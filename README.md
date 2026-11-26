@@ -4,7 +4,7 @@
 
 - 💼 I have 12+ years of experience in IT support, technical troubleshooting, and customer service.
 - 🤖 I'm passionate about Artificial Intelligence, automation, and emerging technologies.
-- 🌱 I'm currently learning **Python, Git, GitHub, and AI/ML fundamentals**.
+- 🌱 I'm currently learning **Python, and Agentic AI Engineering**.
 - 🎯 My goal is to transition into **AI Engineering** and build intelligent solutions to real-world problems.
 - 🛠️ My technical background includes **Microsoft 365, technical support, troubleshooting, and IT systems**.
 - 🤝 I'm looking to collaborate on **beginner-friendly Python, automation, and AI projects**.
