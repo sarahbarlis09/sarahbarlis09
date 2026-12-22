@@ -26,4 +26,5 @@ I'm using GitHub to document my learning journey, share projects, and track my p
 - 🌎 Based in the Philippines
 
 ---
-✨ *From solving IT problems to building AI solutions — one project at a time.*
+✨ *From solving IT problems to building AI solutions*
+
